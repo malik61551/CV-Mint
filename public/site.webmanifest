@@ -1,0 +1,8 @@
+{
+  "name": "CV Mint",
+  "short_name": "CV Mint",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }],
+  "theme_color": "#0B3D91",
+  "background_color": "#FFFFFF",
+  "display": "standalone"
+}

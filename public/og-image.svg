@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B3D91"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <rect x="90" y="120" width="220" height="300" rx="20" fill="white" opacity="0.95"/>
+  <rect x="120" y="160" width="120" height="14" rx="7" fill="#0B3D91"/>
+  <rect x="120" y="190" width="160" height="8" rx="4" fill="#D6E1F5"/>
+  <rect x="120" y="220" width="160" height="8" rx="4" fill="#D6E1F5"/>
+  <rect x="120" y="240" width="120" height="8" rx="4" fill="#D6E1F5"/>
+  <rect x="120" y="280" width="160" height="8" rx="4" fill="#A7F3D6"/>
+  <rect x="120" y="300" width="160" height="8" rx="4" fill="#A7F3D6"/>
+  <text x="380" y="270" font-family="Arial, sans-serif" font-size="64" font-weight="700" fill="white">CV Mint</text>
+  <text x="380" y="320" font-family="Arial, sans-serif" font-size="30" fill="white" opacity="0.9">Crafting Resumes. Building Careers.</text>
+  <text x="380" y="370" font-family="Arial, sans-serif" font-size="22" fill="white" opacity="0.75">Premium ATS Resume Writing &amp; Career Services</text>
+</svg>
