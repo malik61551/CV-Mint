@@ -5,9 +5,9 @@ export const siteConfig = {
     "CV Mint is a premium ATS resume writing and career services studio helping professionals across India and the world land more interviews with resumes, LinkedIn profiles and cover letters that pass every applicant tracking system.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://cvmint.in",
   email: "daksh070124@gmail.com",
-  phoneDisplay: "+91 98765 43210",
-  phoneHref: "+919876543210",
-  whatsappHref: "https://wa.me/919876543210",
+  phoneDisplay: "+91 8726996324",
+  phoneHref: "+918726996324",
+  whatsappHref: "https://wa.me/918726996324",
   director: "Daksh Malik",
   address: "New Delhi, India",
   social: {
